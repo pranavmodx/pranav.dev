@@ -10,7 +10,7 @@ authors:
 superuser: true
 
 # Role/position
-role: CS Student
+role: Software Engineer
 
 # Organizations/Affiliations
 organizations:
@@ -18,13 +18,13 @@ organizations:
   url: "http://www.mec.ac.in"
 
 # Short bio (displayed in user profile at end of posts)
-bio: Pranav Shridhar is a passionate coder and an ardent chess player currently pursuing B.Tech in Computer Science in Govt. Model Engineering College, Thrikkakara.
+bio: Pranav Shridhar is a software engineer who writes about what he learns and plays chess.
 
 interests:
-- Fullstack Software Engineering
-- Data Structures and Algorithms
-- Quantum Computing
-- Computational Physics
+- Software Engineering
+- Backend Engineering
+- System Design and Architecture
+- "AI: LLMs and Agents"
 
 education:
   courses:
@@ -71,10 +71,6 @@ email: "pranavmodx@gmail.com"
 # - Visitors
 ---
 
-I am a sophomore CS student in Govt. Model Engineering College. I'm a passionate coder, chess player, blogger and a technical speaker. I like to stay in tune with the latest technologies through continued learning and development. I aspire to become a Fullstack Software Engineer.
+I’m Pranav, an engineer interested in how software works under the hood. I’ve built web apps, desktop tools, and a small programming language called [ModLang](https://github.com/pranavmodx/modlang). I studied computer science at Govt. Model Engineering College in Kochi.
 
-I love to play chess both [online](https://lichess.org/@/pranavmodx) and on [board](http://ratings.fide.com/profile/45034958). It rejuvenates my mind and improves my focus and concentration. Challenge me anytime for a game! ;)
-
-I also like reading books - crime, detective, mystery and science fiction; and non fiction for self improvement. Some of my favourite authors are HG Wells, Dan Brown and Dale Carnegie.
-
-Besides these, I enjoy listening to music. I shuffle between calm and soothing music and energetic pop and psychedelic rock music. Some of my favourite bands are Linkin Park, Pink Floyd, Tame Impala, The Weeknd and White Moth Black Butterfly!
+I write about software projects, books, and other interests on [my blog](https://blog.pranav.dev/). Outside of coding, I play piano and keyboard, play chess [online](https://lichess.org/@/pranavmodx) and [over the board](https://ratings.fide.com/profile/45034958), read science fiction and mysteries, and listen to a lot of music.

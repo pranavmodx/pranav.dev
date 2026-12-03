@@ -1,0 +1,39 @@
+.navbar {
+  border-bottom: 1px solid rgba(102, 118, 130, 0.24);
+  box-shadow: none;
+}
+
+#profile .avatar {
+  border-radius: 24%;
+}
+
+#about h1,
+.section-heading h1 {
+  font-size: clamp(1.8rem, 4vw, 2.65rem);
+  letter-spacing: -0.045em;
+}
+
+#about p {
+  max-width: 64ch;
+  line-height: 1.7;
+}
+
+.card-simple {
+  border-radius: 12px;
+}
+
+.featurette-logo {
+  display: block;
+  margin: 0 auto;
+  object-fit: contain;
+}
+
+.dark .featurette-logo[src$="/kafka.svg"] {
+  filter: invert(1);
+}
+
+.dark .featurette-logo[src$="/aws.svg"] {
+  background: #fff;
+  border-radius: 6px;
+  padding: 5px;
+}

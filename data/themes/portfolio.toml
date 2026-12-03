@@ -1,0 +1,10 @@
+name = "Portfolio"
+light = true
+
+primary = "#156452"
+menu_primary = "#fbfaf6"
+menu_text = "#283e3a"
+menu_text_active = "#156452"
+menu_title = "#172e29"
+home_section_odd = "#ffffff"
+home_section_even = "#f2f5f1"
