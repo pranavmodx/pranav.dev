@@ -67,4 +67,4 @@ email: "pranavmodx@gmail.com"
 
 I’m Pranav, an engineer interested in how software works under the hood. I’ve built web apps, desktop tools, and a small programming language called [ModLang](https://github.com/pranavmodx/modlang). I studied computer science at Govt. Model Engineering College in Kochi.
 
-I write about software projects, books, and other interests on [my blog](https://blog.pranav.dev/). Outside of coding, I play piano and keyboard, play chess [online](https://lichess.org/@/pranavmodx) and [over the board](https://ratings.fide.com/profile/45034958), read science fiction and mysteries, and listen to a lot of music.
+I write about software projects, books, and other interests on [my blog](https://blog.pranav.dev/). Outside of coding, I play keyboard, play chess [online](https://lichess.org/@/pranavmodx) and [over the board](https://ratings.fide.com/profile/45034958), read science fiction and mysteries, and listen to a lot of music.
