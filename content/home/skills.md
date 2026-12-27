@@ -5,47 +5,59 @@ active = true
 weight = 30
 title = "Skills"
 
-[[feature]]
-  name = "Go"
-  logo = "go"
+[[group]]
+  name = "Languages"
 
-[[feature]]
-  name = "Node.js"
-  logo = "nodejs"
+  [[group.feature]]
+    name = "Go"
+    logo = "go"
 
-[[feature]]
-  name = "Python"
-  logo = "python"
+  [[group.feature]]
+    name = "Python"
+    logo = "python"
 
-[[feature]]
-  name = "React.js"
-  logo = "react"
+  [[group.feature]]
+    name = "C++"
+    logo = "cplusplus"
 
-[[feature]]
-  name = "C++"
-  logo = "cplusplus"
+[[group]]
+  name = "Frameworks & Runtimes"
 
-[[feature]]
-  name = "AWS"
-  logo = "aws"
+  [[group.feature]]
+    name = "Node.js"
+    logo = "nodejs"
 
-[[feature]]
-  name = "Docker"
-  logo = "docker"
+  [[group.feature]]
+    name = "React.js"
+    logo = "react"
 
-[[feature]]
-  name = "Kubernetes"
-  logo = "kubernetes"
+[[group]]
+  name = "Data & Messaging"
 
-[[feature]]
-  name = "Redis"
-  logo = "redis"
+  [[group.feature]]
+    name = "Redis"
+    logo = "redis"
 
-[[feature]]
-  name = "Kafka"
-  logo = "kafka"
+  [[group.feature]]
+    name = "Kafka"
+    logo = "kafka"
 
-[[feature]]
-  name = "RabbitMQ"
-  logo = "rabbitmq"
+  [[group.feature]]
+    name = "RabbitMQ"
+    logo = "rabbitmq"
+
+[[group]]
+  name = "Cloud & Tools"
+
+  [[group.feature]]
+    name = "AWS"
+    logo = "aws"
+
+  [[group.feature]]
+    name = "Docker"
+    logo = "docker"
+
+  [[group.feature]]
+    name = "Kubernetes"
+    logo = "kubernetes"
 +++
